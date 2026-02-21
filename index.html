@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zellige Artisanal de Fès Maroc – Carrelage Marocain Fait Main</title>
+  <meta name="description" content="Atelier artisanal de zellige traditionnel à Fès. Chaque pièce est unique, taillée et assemblée à la main par des maîtres artisans. Projets sur mesure pour riads, hôtels, architectes et particuliers. Expédition internationale." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --gold: #C9A96E;
+      --gold-light: #E8D5B0;
+      --gold-dark: #A0804A;
+      --cream: #F5F0E8;
+      --beige: #EDE5D4;
+      --brown: #4A3728;
+      --brown-dark: #2C1F14;
+      --teal: #2A6B6B;
+      --teal-light: #3D8F8F;
+      --white: #FFFFFF;
+      --text-dark: #2C1F14;
+      --text-mid: #6B5744;
+      --text-light: #9B8570;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* ─── NAV ─────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 0 2rem;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+      transition: all 0.3s;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--brown-dark);
+      letter-spacing: 0.05em;
+    }
+
+    .nav-logo span { color: var(--gold); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-mid);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--white) !important;
+      padding: 0.6rem 1.4rem;
+      border-radius: 30px;
+      font-size: 0.7rem !important;
+      letter-spacing: 0.15em !important;
+      transition: background 0.3s !important;
+    }
+
+    .nav-cta:hover { background: var(--gold-dark) !important; color: var(--white) !important; }
+
+    /* ─── HERO ────────────────────────────────── */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://readdy.ai/api/search-image?query=moroccan%20zellige%20tilework%20riad%20interior%20fes%20traditional%20artisan&width=1920&height=1080&seq=hero001&orientation=landscape');
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      animation: slowZoom 20s ease-in-out infinite alternate;
+    }
+
+    @keyframes slowZoom {
+      from { transform: scale(1.05); }
+      to   { transform: scale(1.0); }
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(20,10,5,0.45) 0%, rgba(20,10,5,0.2) 50%, rgba(20,10,5,0.65) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: var(--white);
+      padding: 0 1.5rem;
+      max-width: 800px;
+      animation: fadeUp 1.2s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      border: 1px solid rgba(201,169,110,0.5);
+      padding: 0.4rem 1.2rem;
+      border-radius: 20px;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 1.2s 0.2s ease both;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.8rem, 7vw, 5.5rem);
+      font-weight: 300;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 1.2s 0.3s ease both;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(255,255,255,0.85);
+      max-width: 500px;
+      margin: 0 auto 2.5rem;
+      animation: fadeUp 1.2s 0.4s ease both;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeUp 1.2s 0.5s ease both;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--gold);
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 1rem 2.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn-primary:hover { background: var(--gold-dark); transform: translateY(-2px); }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: transparent;
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 1rem 2.2rem;
+      border-radius: 50px;
+      border: 1px solid rgba(255,255,255,0.5);
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .btn-outline:hover { background: rgba(255,255,255,0.15); }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(6px); }
+    }
+
+    /* ─── SECTION STYLES ─────────────────────── */
+    section { padding: 6rem 2rem; }
+
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-label::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: block;
+    }
+
+    .section-label span {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--brown-dark);
+      margin-bottom: 1.2rem;
+    }
+
+    .section-title em { font-style: italic; color: var(--gold); }
+
+    .section-subtitle {
+      font-size: 0.88rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--text-mid);
+      max-width: 500px;
+    }
+
+    /* ─── TRADITION SECTION ──────────────────── */
+    .tradition {
+      background: var(--cream);
+    }
+
+    .tradition-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .tradition-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 1rem;
+    }
+
+    .tradition-img-main {
+      grid-column: 1 / 2;
+      grid-row: 1 / 3;
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+    }
+
+    .tradition-img-sm1,
+    .tradition-img-sm2 {
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .tradition-images img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+    }
+
+    .tradition-images img:hover { transform: scale(1.04); }
+
+    .tradition-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 2.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--beige);
+    }
+
+    .stat-item {}
+
+    .stat-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      margin-top: 0.3rem;
+    }
+
+    /* ─── SAVOIR-FAIRE ───────────────────────── */
+    .savoir-faire {
+      background: var(--brown-dark);
+      color: var(--white);
+    }
+
+    .savoir-faire .section-title { color: var(--white); }
+    .savoir-faire .section-subtitle { color: rgba(255,255,255,0.65); }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+
+    .step-card {
+      position: relative;
+      padding: 2rem 1.5rem;
+      border: 1px solid rgba(201,169,110,0.2);
+      border-radius: 4px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .step-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+
+    .step-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      font-weight: 300;
+      color: rgba(201,169,110,0.2);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .step-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(201,169,110,0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+      color: var(--gold);
+      font-size: 1.2rem;
+    }
+
+    .step-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: var(--gold-light);
+      margin-bottom: 0.8rem;
+    }
+
+    .step-text {
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.6);
+    }
+
+    /* ─── COLLECTIONS ────────────────────────── */
+    .collections { background: var(--beige); }
+
+    .collections-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 300px 300px;
+      gap: 1rem;
+    }
+
+    .coll-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .coll-item:first-child {
+      grid-row: 1 / 3;
+    }
+
+    .coll-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .coll-item:hover img { transform: scale(1.06); }
+
+    .coll-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20,10,5,0.75) 0%, transparent 50%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.5rem;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .coll-item:hover .coll-overlay { opacity: 1; }
+
+    .coll-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: var(--white);
+    }
+
+    .coll-desc {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.75);
+      margin-top: 0.3rem;
+    }
+
+    .coll-tag {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: rgba(201,169,110,0.9);
+      color: var(--white);
+      font-size: 0.6rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+    }
+
+    /* ─── RÉALISATIONS ───────────────────────── */
+    .realisations { background: var(--cream); }
+
+    .real-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .real-card {
+      background: var(--white);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .real-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+
+    .real-img {
+      height: 220px;
+      overflow: hidden;
+    }
+
+    .real-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+    }
+
+    .real-card:hover .real-img img { transform: scale(1.08); }
+
+    .real-body {
+      padding: 1.5rem;
+    }
+
+    .real-category {
+      font-size: 0.62rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .real-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--brown-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .real-text {
+      font-size: 0.8rem;
+      line-height: 1.7;
+      color: var(--text-light);
+    }
+
+    /* ─── TÉMOIGNAGES ────────────────────────── */
+    .testimonials {
+      background: var(--teal);
+      color: var(--white);
+    }
+
+    .testimonials .section-title { color: var(--white); }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+
+    .testi-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 4px;
+      padding: 2rem;
+      transition: background 0.3s;
+    }
+
+    .testi-card:hover { background: rgba(255,255,255,0.14); }
+
+    .testi-stars {
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .testi-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 1.5rem;
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .testi-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(201,169,110,0.4);
+    }
+
+    .testi-name {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gold-light);
+    }
+
+    .testi-location {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ─── CONTACT / DEVIS ────────────────────── */
+    .contact { background: var(--beige); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-info { }
+
+    .contact-info p {
+      font-size: 0.88rem;
+      line-height: 1.8;
+      color: var(--text-mid);
+      margin: 1.5rem 0 2.5rem;
+    }
+
+    .contact-items { display: flex; flex-direction: column; gap: 1.2rem; }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .contact-detail-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+
+    .contact-detail-value {
+      font-size: 0.88rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    /* Form */
+    .contact-form { }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-mid);
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      background: var(--white);
+      border: 1px solid rgba(74,55,40,0.15);
+      border-radius: 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+      color: var(--text-dark);
+      transition: border-color 0.3s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 110px; }
+
+    .form-submit {
+      width: 100%;
+      padding: 1rem;
+      background: var(--gold);
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .form-submit:hover { background: var(--gold-dark); transform: translateY(-2px); }
+
+    /* ─── FOOTER ──────────────────────────────── */
+    footer {
+      background: var(--brown-dark);
+      color: rgba(255,255,255,0.7);
+      padding: 4rem 2rem 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .footer-brand-name span { color: var(--gold); }
+
+    .footer-brand-text {
+      font-size: 0.8rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 0.8rem;
+    }
+
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .footer-social a:hover { border-color: var(--gold); color: var(--gold); }
+
+    .footer-col-title {
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+
+    .footer-links a {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.3);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-bottom a { color: rgba(255,255,255,0.3); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--gold); }
+
+    /* ─── ZELLIGE PATTERN DIVIDER ─────────────── */
+    .divider {
+      height: 40px;
+      background-image: repeating-linear-gradient(
+        45deg,
+        var(--gold) 0px,
+        var(--gold) 2px,
+        transparent 2px,
+        transparent 12px
+      );
+      opacity: 0.12;
+    }
+
+    /* ─── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 900px) {
+      .tradition-grid,
+      .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .steps-grid { grid-template-columns: 1fr 1fr; }
+      .collection-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+      .coll-item:first-child { grid-row: auto; }
+      .real-grid { grid-template-columns: 1fr 1fr; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .steps-grid { grid-template-columns: 1fr; }
+      .collection-grid { grid-template-columns: 1fr; }
+      .real-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .tradition-images { grid-template-columns: 1fr; }
+    }
+
+    /* ─── SCROLL ANIMATIONS ──────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="navbar">
+    <div class="nav-logo">Zellige <span>Fès</span></div>
+    <ul class="nav-links">
+      <li><a href="#tradition">Tradition</a></li>
+      <li><a href="#savoir-faire">Savoir-Faire</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#contact" class="nav-cta">✦ Devis</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag">✦ Artisanat de Fès, Maroc</div>
+      <h1>L'art du <em>zellige</em><br>fait à la main</h1>
+      <p>Chaque pièce est unique — taillée, émaillée et assemblée par des maîtres artisans de la médina de Fès, héritiers d'une tradition millénaire.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary"><i class="fa fa-pencil"></i> Demander un devis</a>
+        <a href="#collections" class="btn-outline"><i class="fa fa-th"></i> Voir les collections</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <i class="fa fa-chevron-down"></i>
+      <span>Défiler</span>
+    </div>
+  </section>
+
+  <!-- ── TRADITION ── -->
+  <section class="tradition" id="tradition">
+    <div class="container">
+      <div class="tradition-grid">
+        <div class="tradition-images reveal">
+          <div class="tradition-img-main">
+            <img src="https://readdy.ai/api/search-image?query=moroccan%20artisan%20hands%20cutting%20zellige%20tiles%20fes%20medina&width=600&height=800&seq=trad001&orientation=portrait" alt="Artisan coupant le zellige" loading="lazy" />
+          </div>
+          <div class="tradition-img-sm1">
+            <img src="https://readdy.ai/api/search-image?query=colorful%20moroccan%20zellige%20mosaic%20pattern%20geometric%20closeup&width=400&height=300&seq=trad002" alt="Motifs géométriques zellige" loading="lazy" />
+          </div>
+          <div class="tradition-img-sm2">
+            <img src="https://readdy.ai/api/search-image?query=traditional%20moroccan%20kiln%20pottery%20fes%20artisan%20workshop&width=400&height=300&seq=trad003" alt="Four traditionnel" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay:0.2s">
+          <div class="section-label"><span>Tradition Ancestrale</span></div>
+          <h2 class="section-title">Un savoir-faire<br>transmis depuis le <em>XIVe siècle</em></h2>
+          <p class="section-subtitle" style="margin-bottom:1.5rem">Nos maîtres artisans perpétuent les gestes ancestraux de la médina de Fès. L'argile est extraite localement, façonnée à la main, cuite dans des fours traditionnels et finement taillée au marteau et au burin.</p>
+          <p class="section-subtitle">Chaque commande est un projet unique, conçu en collaboration étroite avec nos clients : architectes, hôteliers, décorateurs, ou particuliers du monde entier.</p>
+
+          <div class="tradition-stats">
+            <div class="stat-item">
+              <div class="stat-number">+30</div>
+              <div class="stat-label">Années d'expérience</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Projets réalisés</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">40+</div>
+              <div class="stat-label">Pays livrés</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── SAVOIR-FAIRE ── -->
+  <section class="savoir-faire" id="savoir-faire">
+    <div class="container">
+      <div class="section-label"><span>Notre Processus</span></div>
+      <h2 class="section-title reveal" style="color:#fff">De l'argile à l'œuvre d'art :<br><em>4 étapes entièrement à la main</em></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">Aucune machine n'intervient dans notre processus. De la préparation de l'argile à la pose finale, chaque geste est guidé par des années d'expérience et de passion.</p>
+
+      <div class="steps-grid">
+        <div class="step-card reveal" style="transition-delay:0.1s">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fa fa-fire"></i></div>
+          <div class="step-title">Façonnage & Cuisson</div>
+          <p class="step-text">L'argile locale est malaxée, moulée à la main en plaques uniformes puis cuite dans des fours à bois traditionnels à plus de 1000°C.</p>
+        </div>
+        <div class="step-card reveal" style="transition-delay:0.2s">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fa fa-paint-brush"></i></div>
+          <div class="step-title">Émaillage</div>
+          <p class="step-text">Les pigments naturels sont appliqués à la main sur chaque carreau. Nos 60+ coloris sont préparés selon des recettes secrètes transmises de génération en génération.</p>
+        </div>
+        <div class="step-card reveal" style="transition-delay:0.3s">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fa fa-cut"></i></div>
+          <div class="step-title">Taille au burin</div>
+          <p class="step-text">Chaque pièce est découpée manuellement au marteau et au burin pour obtenir les formes géométriques précises qui composent les motifs.</p>
+        </div>
+        <div class="step-card reveal" style="transition-delay:0.4s">
+          <div class="step-number">04</div>
+          <div class="step-icon"><i class="fa fa-th-large"></i></div>
+          <div class="step-title">Assemblage</div>
+          <p class="step-text">Les pièces sont assemblées face contre terre selon le dessin final, jointoyées au plâtre de Paris, puis la dalle est retournée pour révéler le motif.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── COLLECTIONS ── -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="collections-header">
+        <div>
+          <div class="section-label"><span>Nos Collections</span></div>
+          <h2 class="section-title">Des motifs pour chaque <em>univers</em></h2>
+        </div>
+        <p class="section-subtitle">Choisissez parmi nos collections ou créez votre propre motif sur mesure.</p>
+      </div>
+
+      <div class="collection-grid reveal">
+        <div class="coll-item">
+          <span class="coll-tag">Signature</span>
+          <img src="https://readdy.ai/api/search-image?query=moroccan%20zellige%20blue%20white%20geometric%20riad%20floor%20large&width=800&height=700&seq=coll001&orientation=portrait" alt="Zellige Andalou" loading="lazy" />
+          <div class="coll-overlay">
+            <div class="coll-name">Collection Andalouse</div>
+            <div class="coll-desc">Motifs géométriques classiques bleu & blanc</div>
+          </div>
+        </div>
+        <div class="coll-item">
+          <img src="https://readdy.ai/api/search-image?query=moroccan%20zellige%20colorful%20star%20pattern%20terracotta&width=400&height=280&seq=coll002" alt="Zellige Étoile" loading="lazy" />
+          <div class="coll-overlay">
+            <div class="coll-name">Étoile de Fès</div>
+            <div class="coll-desc">Motif étoilé traditionnel</div>
+          </div>
+        </div>
+        <div class="coll-item">
+          <img src="https://readdy.ai/api/search-image?query=moroccan%20zellige%20green%20turquoise%20wall%20fountain&width=400&height=280&seq=coll003" alt="Zellige Jardin" loading="lazy" />
+          <div class="coll-overlay">
+            <div class="coll-name">Jardin de Marrakech</div>
+            <div class="coll-desc">Verts & turquoises vibrants</div>
+          </div>
+        </div>
+        <div class="coll-item">
+          <img src="https://readdy.ai/api/search-image?query=moroccan%20zellige%20gold%20ochre%20terracotta%20warm%20tones&width=400&height=280&seq=coll004" alt="Zellige Sahara" loading="lazy" />
+          <div class="coll-overlay">
+            <div class="coll-name">Sahara</div>
+            <div class="coll-desc">Ocres & dorés du désert</div>
+          </div>
+        </div>
+        <div class="coll-item">
+          <span class="coll-tag">Nouveau</span>
+          <img src="https://readdy.ai/api/search-image?query=moroccan%20zellige%20minimalist%20monochrome%20modern%20architecture&width=400&height=280&seq=coll005" alt="Zellige Contemporain" loading="lazy" />
+          <div class="coll-overlay">
+            <div class="coll-name">Contemporain</div>
+            <div class="coll-desc">Lignes épurées pour intérieurs modernes</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RÉALISATIONS ── -->
+  <section class="realisations" id="realisations">
+    <div class="container">
+      <div class="section-label"><span>Projets Réalisés</span></div>
+      <h2 class="section-title reveal">Nos <em>réalisations</em> à travers le monde</h2>
+
+      <div class="real-grid">
+        <div class="real-card reveal" style="transition-delay:0.1s">
+          <div class="real-img">
+            <img src="https://readdy.ai/api/search-image?query=luxury%20moroccan%20riad%20courtyard%20zellige%20fountain%20fes&width=600&height=400&seq=real001" alt="Riad Fès" loading="lazy" />
+          </div>
+          <div class="real-body">
+            <div class="real-category">Hôtellerie</div>
+            <div class="real-title">Riad Palais, Fès</div>
+            <p class="real-text">Sol et fontaine intérieure en zellige bleu & blanc pour un riad 5 étoiles. 280 m² réalisés en 6 semaines.</p>
+          </div>
+        </div>
+        <div class="real-card reveal" style="transition-delay:0.2s">
+          <div class="real-img">
+            <img src="https://readdy.ai/api/search-image?query=moroccan%20style%20restaurant%20paris%20zellige%20wall%20interior%20design&width=600&height=400&seq=real002" alt="Restaurant Paris" loading="lazy" />
+          </div>
+          <div class="real-body">
+            <div class="real-category">Restauration</div>
+            <div class="real-title">Restaurant Dar, Paris</div>
+            <p class="real-text">Habillage mural en zellige multicolore pour un restaurant gastronomique marocain au cœur de Paris.</p>
+          </div>
+        </div>
+        <div class="real-card reveal" style="transition-delay:0.3s">
+          <div class="real-img">
+            <img src="https://readdy.ai/api/search-image?query=modern%20villa%20bathroom%20moroccan%20zellige%20hammam%20spa&width=600&height=400&seq=real003" alt="Villa Hammam" loading="lazy" />
+          </div>
+          <div class="real-body">
+            <div class="real-category">Résidentiel</div>
+            <div class="real-title">Villa privée, Dubai</div>
+            <p class="real-text">Hammam privé et salle de bains principale entièrement habillés de zellige vert émeraude sur mesure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TÉMOIGNAGES ── -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-label"><span style="color:rgba(255,255,255,0.5)">Témoignages</span></div>
+      <h2 class="section-title reveal">Ce que disent<br>nos <em style="color:var(--gold-light)">clients</em></h2>
+
+      <div class="testi-grid">
+        <div class="testi-card reveal" style="transition-delay:0.1s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Une qualité exceptionnelle. Les artisans ont su reproduire exactement nos motifs personnalisés. Le résultat dans notre riad est tout simplement magique."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://readdy.ai/api/search-image?query=professional%20french%20woman%20portrait%20architect&width=80&height=80&seq=ava001&orientation=squarish" alt="Sophie M." />
+            <div>
+              <div class="testi-name">Sophie Merlier</div>
+              <div class="testi-location">Architecte d'intérieur, Paris</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal" style="transition-delay:0.2s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Livraison rapide vers Dubai, emballage parfait, zéro casse. La qualité de l'émail est incomparable avec ce qu'on trouve industriellement."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://readdy.ai/api/search-image?query=professional%20middle%20eastern%20man%20portrait%20businessman&width=80&height=80&seq=ava002&orientation=squarish" alt="Khalid A." />
+            <div>
+              <div class="testi-name">Khalid Al-Rashidi</div>
+              <div class="testi-location">Promoteur immobilier, Dubai</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal" style="transition-delay:0.3s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Nous avons commandé pour notre restaurant parisien. L'équipe a été très professionnelle du devis à la livraison. Nos clients sont émerveillés."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://readdy.ai/api/search-image?query=professional%20french%20man%20restaurant%20owner%20portrait&width=80&height=80&seq=ava003&orientation=squarish" alt="Thierry B." />
+            <div>
+              <div class="testi-name">Thierry Bernard</div>
+              <div class="testi-location">Restaurateur, Lyon</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <div class="section-label"><span>Nous Contacter</span></div>
+          <h2 class="section-title reveal">Demandez votre<br><em>devis gratuit</em></h2>
+          <p class="reveal">Décrivez-nous votre projet — surface, motif, coloris, délais — et nous vous répondons sous 24h avec une estimation personnalisée et des échantillons sur demande.</p>
+
+          <div class="contact-items reveal" style="transition-delay:0.1s">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa fa-map-marker"></i></div>
+              <div>
+                <div class="contact-detail-label">Atelier</div>
+                <div class="contact-detail-value">Médina de Fès, Maroc</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa fa-phone"></i></div>
+              <div>
+                <div class="contact-detail-label">Téléphone & WhatsApp</div>
+                <div class="contact-detail-value">+212 6XX XX XX XX</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa fa-envelope"></i></div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <div class="contact-detail-value">contact@zellige-fes.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa fa-globe"></i></div>
+              <div>
+                <div class="contact-detail-label">Expédition</div>
+                <div class="contact-detail-value">Internationale — 40+ pays</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form reveal" style="transition-delay:0.2s">
+          <form onsubmit="event.preventDefault(); alert('Merci ! Nous vous répondons sous 24h.');">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" placeholder="Sophie" required />
+              </div>
+              <div class="form-group">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" placeholder="Dupont" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="sophie@exemple.com" required />
+            </div>
+            <div class="form-group">
+              <label for="pays">Pays de livraison</label>
+              <input type="text" id="pays" placeholder="France, UAE, USA…" />
+            </div>
+            <div class="form-group">
+              <label for="type">Type de projet</label>
+              <select id="type">
+                <option value="">Sélectionner…</option>
+                <option>Riad / Hôtel</option>
+                <option>Restaurant</option>
+                <option>Résidence privée</option>
+                <option>Hammam / Spa</option>
+                <option>Projet commercial</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Description du projet</label>
+              <textarea id="message" placeholder="Surface approximative, motif souhaité, coloris, délais…"></textarea>
+            </div>
+            <button type="submit" class="form-submit"><i class="fa fa-paper-plane"></i> &nbsp; Envoyer ma demande</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Zellige <span>Fès</span></div>
+        <p class="footer-brand-text">Atelier artisanal de zellige traditionnel au cœur de la médina de Fès. Projets sur mesure pour architectes, hôteliers et particuliers du monde entier.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#tradition">Notre Histoire</a></li>
+          <li><a href="#savoir-faire">Savoir-Faire</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#testimonials">Témoignages</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#contact">Zellige sur mesure</a></li>
+          <li><a href="#contact">Projet hôtelier</a></li>
+          <li><a href="#contact">Livraison internationale</a></li>
+          <li><a href="#contact">Échantillons gratuits</a></li>
+          <li><a href="#contact">Conseil décoration</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="mailto:contact@zellige-fes.com">contact@zellige-fes.com</a></li>
+          <li><a href="tel:+212600000000">+212 6XX XX XX XX</a></li>
+          <li><a href="#">Médina de Fès, Maroc</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Zellige Artisanal de Fès. Tous droits réservés.</span>
+      <span><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></span>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(r => observer.observe(r));
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        navbar.style.height = '58px';
+        navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.12)';
+      } else {
+        navbar.style.height = '70px';
+        navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.08)';
+      }
+    });
+  </script>
+</body>
+</html>
