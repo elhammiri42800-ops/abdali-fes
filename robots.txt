@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zellige-beldi-fes-maroc.com/sitemap.xml
